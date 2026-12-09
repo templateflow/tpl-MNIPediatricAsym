@@ -1,0 +1,25 @@
+2.0.0 2026-12-09
+  - template_description.json: cohort age units in full; BIDSVersion 1.11.0,
+    TemplateFlowVersion 2.0.0.
+  - Licenses: License LicenseRef-HPND-MNI (was 'MIT-derived. See LICENSE file');
+    LICENSE starts with its SPDX-License-Identifier line, parts of its text updated.
+  - template_description.json: cohort corrected.
+  - New files: README.md, tpl-MNIPediatricAsym_cohorts.json,
+    tpl-MNIPediatricAsym_cohorts.tsv.
+
+## Wed Dec  9 00:00:00 2026 - T1w, T2w and PD intensities
+The res-1 T1w, T2w and PD averages of the six cohorts are written again from the MNI's files
+(nihpd_asym_<range>_{t1w,t2w,pdw}.nii of nihpd_asym_<range>_nifti.zip) by
+scripts/rescale_intensities.py, stored as int16 with scl_slope max / 32767 and scl_inter 0.
+The copies of June 2019 held the integer part of the MNI's values (the first version of
+scripts/sanitize.py cast them to int16 without scaling): about 100 distinct values instead of
+about 60,000, each lowered by 0.5 on average. They now read as the MNI's values within half a
+step (less than 0.0017 on the MNI's 0 to 100 scale).
+The res-2 averages are written again by scripts/resample_res2.py: cubic B-spline interpolation
+of the MNI's 1 mm values at the res-2 voxel centres, values below 0 set to 0, stored the same
+way. The previous res-2 copies had been resampled from the truncated res-1 files, so they
+carried the same bias.
+The res-1 CSF probability map of cohort 6 kept the MNI's background, one step below 0
+(-5.96e-08), in about 6.9 million voxels; scripts/clip_probseg.py sets those values to 0.
+scripts/sanitize.py records the intake of 2019 and is not part of this fix: running it again
+would store the res-2 averages with nibabel's own scl_slope and scl_inter.
