@@ -7,22 +7,21 @@
     "McKinstry RC",
     "Collins DL"
   ],
-  "BIDSVersion": "1.1.0",
+  "BIDSVersion": "1.11.0",
   "Curators": [
     "Esteban O"
   ],
   "Identifier": "MNIPediatricAsym",
-  "License": "MIT-derived. See LICENSE file",
+  "License": "LicenseRef-HPND-MNI",
   "Name": "MNI's unbiased standard MRI template for pediatric data from the 4.5 to 18.5y age range",
-  "RRID": "SCR_008796",
+  "RRID": "RRID:SCR_008794",
   "ReferencesAndLinks": [
     "https://doi.org/10.1016/j.neuroimage.2010.07.033",
     "https://doi.org/10.1016/S1053-8119(09)70884-5",
-    "http://nist.mni.mcgill.ca/?p=974",
-    "https://doi.org/10.1007/3-540-48714-X_16"
+    "http://nist.mni.mcgill.ca/?p=974"
   ],
   "Species": "Homo sapiens",
-  "TemplateFlowVersion": "1.0.0",
+  "TemplateFlowVersion": "2.0.0",
   "cohort": {
     "1": {
       "age": [
@@ -30,7 +29,7 @@
         18.5
       ],
       "name": "whole age range",
-      "units": "yr"
+      "units": "years"
     },
     "2": {
       "age": [
@@ -38,7 +37,7 @@
         8.5
       ],
       "name": "prepuberty",
-      "units": "yr"
+      "units": "years"
     },
     "3": {
       "age": [
@@ -46,15 +45,15 @@
         11.0
       ],
       "name": "pre- to early puberty",
-      "units": "yr"
+      "units": "years"
     },
     "4": {
       "age": [
         7.5,
         13.5
       ],
-      "name": "pre- to mid- puberty",
-      "units": "yr"
+      "name": "pre- to mid-puberty",
+      "units": "years"
     },
     "5": {
       "age": [
@@ -62,7 +61,7 @@
         14.0
       ],
       "name": "early to advanced puberty",
-      "units": "yr"
+      "units": "years"
     },
     "6": {
       "age": [
@@ -70,7 +69,7 @@
         18.5
       ],
       "name": "postpuberty",
-      "units": "yr"
+      "units": "years"
     }
   },
   "res": {
