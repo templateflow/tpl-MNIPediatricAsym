@@ -1,3 +1,12 @@
+2.0.0 2026-12-09
+  - template_description.json: cohort age units in full; BIDSVersion 1.11.0,
+    TemplateFlowVersion 2.0.0.
+  - Licenses: License LicenseRef-HPND-MNI (was 'MIT-derived. See LICENSE file');
+    LICENSE starts with its SPDX-License-Identifier line, parts of its text updated.
+  - template_description.json: cohort corrected.
+  - New files: README.md, tpl-MNIPediatricAsym_cohorts.json,
+    tpl-MNIPediatricAsym_cohorts.tsv.
+
 ## Wed Dec  9 00:00:00 2026 - T1w, T2w and PD intensities
 The res-1 T1w, T2w and PD averages of the six cohorts are written again from the MNI's files
 (nihpd_asym_<range>_{t1w,t2w,pdw}.nii of nihpd_asym_<range>_nifti.zip) by
