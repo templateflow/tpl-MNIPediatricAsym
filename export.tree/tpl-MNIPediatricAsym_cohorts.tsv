@@ -1,7 +1,0 @@
-cohort_id	description	age_min	age_max	age_units	age_reference	sample_size	sex
-cohort-1	whole age range	4.5	18.5	years	postnatal	n/a	n/a
-cohort-2	prepuberty	4.5	8.5	years	postnatal	n/a	n/a
-cohort-3	pre- to early puberty	7	11	years	postnatal	n/a	n/a
-cohort-4	pre- to mid-puberty	7.5	13.5	years	postnatal	n/a	n/a
-cohort-5	early to advanced puberty	10	14	years	postnatal	n/a	n/a
-cohort-6	postpuberty	13	18.5	years	postnatal	n/a	n/a
