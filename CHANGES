@@ -3,7 +3,7 @@
     TemplateFlowVersion 2.0.0.
   - Licenses: License LicenseRef-HPND-MNI (was 'MIT-derived. See LICENSE file');
     LICENSE starts with its SPDX-License-Identifier line, parts of its text updated.
-  - template_description.json: cohort corrected.
+  - template_description.json: RRID, ReferencesAndLinks, cohort corrected.
   - New files: README.md, tpl-MNIPediatricAsym_cohorts.json,
     tpl-MNIPediatricAsym_cohorts.tsv.
 
